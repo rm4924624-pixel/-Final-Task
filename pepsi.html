@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بحث عن كيفية تسويق منتج بيبسي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>بحث عن كيفية تسويق منتج</h1>
+  <p>دراسة حالة: منتج بيبسي Pepsi</p>
+  <button onclick="sayHello()">اضغط هنا للترحيب 👋</button>
+  <p id="welcome-msg"></p>
+  <button onclick="changeBackground()">غير لون الخلفية 🎨</button>
+</header>
+
+<main>
+  <section class="card">
+    <h2>المقدمة</h2>
+    <p>يعتبر التسويق هو أساس نجاح أي منتج، فمهما كانت جودة المنتج عالية، لن ينجح بدون خطة تسويقية قوية تصل به إلى المستهلك.</p>
+    <p>وتعتبر شركة بيبسي من أنجح الشركات في العالم في التسويق، لأنها لا تبيع مشروب غازي فقط، بل تبيع أسلوب حياة، شباب، متعة، وموسيقى وكرة قدم.</p>
+  </section>
+
+  <section class="card">
+    <h2>أولاً: التعريف بالمنتج</h2>
+    <ul>
+      <li><b>الاسم:</b> بيبسي Pepsi</li>
+      <li><b>الشركة:</b> بيبسيكو PepsiCo</li>
+      <li><b>نوع المنتج:</b> مشروب غازي</li>
+      <li><b>الشعار:</b> بيبسي.. عيشها بجنون</li>
+      <li><b>الفئة المستهدفة:</b> الشباب من 13 إلى 35 سنة</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>ثانياً: تحليل SWOT</h2>
+    <button onclick="toggleSection('swot')">إظهار / إخفاء التحليل</button>
+    <div id="swot">
+      <h3>نقاط القوة</h3>
+      <p>براند عالمي معروف، شبكة توزيع ضخمة، ميزانية إعلانات كبيرة، تنوع في المنتجات.</p>
+      <h3>نقاط الضعف</h3>
+      <p>نسبة سكر عالية، الاعتماد على فئة الشباب فقط، ارتفاع تكلفة الإعلانات.</p>
+      <h3>الفرص</h3>
+      <p>زيادة الطلب في الصيف، انتشار السوشيال ميديا، نكهات جديدة، منتجات زيرو سكر.</p>
+      <h3>التهديدات</h3>
+      <p>منافس قوي وهو كوكاكولا، زيادة الوعي الصحي، ارتفاع أسعار الخامات.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>ثالثاً: كيفية تسويق بيبسي - المزيج التسويقي 4Ps</h2>
+    <p><b>المنتج:</b> الحفاظ على الطعم الأصلي، أحجام مختلفة، نكهات جديدة، بيبسي زيرو سكر.</p>
+    <p><b>السعر:</b> سعر مناسب للطلاب، عروض اشتري 2 وخد 1، خصومات في رمضان والصيف.</p>
+    <p><b>المكان:</b> موجود في كل مكان: سوبر ماركت، كشك، مطعم، كافيه، سينما، نادي.</p>
+    <p><b>الترويج:</b> إعلانات مع محمد صلاح وميسي، رعاية كرة القدم، حملات سوشيال ميديا، كتابة اسمك على الكانز.</p>
+  </section>
+
+  <section class="card">
+    <h2>جزء تفاعلي: اعرف نتيجتك</h2>
+    <input type="number" id="score" placeholder="ادخل الدرجة من 100">
+    <br><br>
+    <button onclick="checkGrade()">اعرف النتيجة</button>
+    <p id="result">النتيجة: </p>
+  </section>
+
+  <section class="card">
+    <h2>رابعاً: الخاتمة</h2>
+    <p>نجحت بيبسي لأنها فهمت عميلها صح، وعرفت إن الشباب مش بيشتري مشروب، بيشتري إحساس بالحرية والمتعة والانتماء لجيله.</p>
+  </section>
+</main>
+
+<footer>
+ 
+</footer>
+
+<script>
+function sayHello() {
+  document.getElementById("welcome-msg").innerText = "أهلا وسهلا بيك في صفحة بحث بيبسي ❤️";
+  alert("أهلا وسهلا بك في صفحة النتائج");
+}
+function changeBackground() {
+  document.body.classList.toggle("dark-mode");
+}
+function toggleSection(id) {
+  let section = document.getElementById(id);
+  if (section.style.display === "none") {
+    section.style.display = "block";
+  } else {
+    section.style.display = "none";
+  }
+}
+function checkGrade() {
+  let degree = Number(document.getElementById("score").value);
+  if (degree === 0) {
+    document.getElementById("result").innerText = "النتيجة: من فضلك ادخل الدرجة الأول";
+    return;
+  }
+  if (degree >= 50) {
+    document.getElementById("result").innerText = "النتيجة: مبروك، ناجح";
+  } else {
+    document.getElementById("result").innerText = "النتيجة: للأسف، راسب";
+  }
+}
+</script>
+
+</body>
+</html>
